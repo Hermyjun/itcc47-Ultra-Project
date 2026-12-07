@@ -1,2 +1,6 @@
 
 itcc47-Ultra-Project/
+
+.venv/
+venv/
+__pycache__/
